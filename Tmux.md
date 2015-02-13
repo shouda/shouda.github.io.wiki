@@ -33,3 +33,14 @@
 ### ~/.tmux.conf
 
 * my [tmux configuration](https://gist.github.com/shouda/96d19fee1c46df7cc7c8)
+
+### ~/.tmux/default.conf
+
+```apache
+# default layout
+select-pane -t 1 # select the first (1) pane
+split-window -h -p 40 # split it into two halves
+select-pane -t 2 # select the new, second (2) pane
+split-window -v -p 30 # split it into two halves
+select-pane -t 1
+```
