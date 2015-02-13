@@ -32,4 +32,4 @@
 
 ### ~/.tmux.conf
 
-* [tmux configuration](https://gist.github.com/shouda/96d19fee1c46df7cc7c8)
+* my [tmux configuration](https://gist.github.com/shouda/96d19fee1c46df7cc7c8)
